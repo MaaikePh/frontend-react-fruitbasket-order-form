@@ -45,3 +45,4 @@ const resetFruits = () => {
 }
 
 export default App
+
